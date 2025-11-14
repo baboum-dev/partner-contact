@@ -34,6 +34,11 @@
                         </h1>
                     </div>
                     <notebook>
+                        <page string="Settings" id="settings">
+                            <group>
+                                <field name="name" />
+                            </group>
+                        </page>
                         <page string="Members">
                             <field name="rel_team_ids">
                                 <list editable="bottom">
