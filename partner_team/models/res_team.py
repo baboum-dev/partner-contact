@@ -3,6 +3,7 @@ from odoo import fields, models
 
 class Team(models.Model):
     _name = "res.team"
+    _description = "Team"
     _inherit = ["image.mixin"]
     _mailing_enabled = True
 
