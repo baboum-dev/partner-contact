@@ -1,11 +1,11 @@
-# Copyright 2023 camptocamp (<http://www.camptocamp.ch)
+# Copyright 2025 Baboum (<https://baboum.be>)
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
 {
     "name": "Partner Team",
     "version": "18.0.1.0.0",
     "category": "Contacts",
-    "author": "Camptocamp, " "Odoo Community Association (OCA)",
+    "author": "Baboum, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/partner-contact",
     "license": "AGPL-3",
     "depends": ["base", "contacts", "partner_contact_role"],
