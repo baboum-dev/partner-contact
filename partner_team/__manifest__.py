@@ -3,9 +3,9 @@
 
 {
     "name": "Partner Team",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Contacts",
-    "author": "Camptocamp, " "Odoo Community Association (OCA)",
+    "author": "Camptocamp, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/partner-contact",
     "license": "AGPL-3",
     "depends": ["base", "contacts", "partner_contact_role"],
