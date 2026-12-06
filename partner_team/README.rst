@@ -64,7 +64,7 @@ Credits
 Authors
 -------
 
-* Camptocamp
+* Baboum
 
 Contributors
 ------------
